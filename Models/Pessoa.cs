@@ -14,7 +14,7 @@ namespace Aula_C__15._06._2026.Models
             get { return Idade; }
             set
             {
-                if (Idade == 0 && (Idade > 0 || Idade < 150))
+                if (Idade == 0 && (Idade > 0 || Idade < 130))
                 {
                     Idade = value;
                 }

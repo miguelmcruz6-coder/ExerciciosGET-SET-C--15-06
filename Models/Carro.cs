@@ -38,7 +38,7 @@ namespace Aula_C__15._06._2026.Models
             get {return _ano;}
             set
             {
-                if(_ano == 0 && (value > 1886 || value < 2026))
+                if(_ano == 0 && (value > 1886 || value < 2027))
                 {
                     _ano = value;
                 }

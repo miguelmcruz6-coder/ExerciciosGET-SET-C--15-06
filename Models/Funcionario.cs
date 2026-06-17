@@ -28,7 +28,7 @@ namespace Aula_C__15._06._2026.Models
             get { return _salario; }
             set
             {
-                if (_salario == 0 && value > _salario)
+                if (value > _salario)
                 {
                     _salario = value;
                 }

@@ -14,7 +14,7 @@ namespace Aula_C__15._06._2026.Models
             get { return _valorEmCelsius; }
             set
             {
-                if (_valorEmCelsius == 0 && value > -273 && value < 100)
+                if (_valorEmCelsius == 0 && value > -274 && value < 101)
                 {
                     _valorEmCelsius = value;
                 }
@@ -22,10 +22,7 @@ namespace Aula_C__15._06._2026.Models
         }
         public decimal Fahrenheit
         {
-            get
-            {
-                return ((_valorEmCelsius * 9 / 5) + 32);
-            }
+            get { return ((_valorEmCelsius * 9 / 5) + 32); }
         }
     }
 }

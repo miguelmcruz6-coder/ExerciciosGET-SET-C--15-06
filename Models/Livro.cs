@@ -9,7 +9,7 @@ namespace Aula_C__15._06._2026.Models
     {
         private string _titulo = string.Empty;
         private string _autor = string.Empty;
-        private int numeroPaginas;
+        private int _numeroPaginas;
         
         public string Titulo
         {
@@ -35,12 +35,12 @@ namespace Aula_C__15._06._2026.Models
         }
         public int NumeroPaginas
         {
-            get { return numeroPaginas; }
+            get { return _numeroPaginas; }
             set
             {
-                if(numeroPaginas == 0 && value > 0)
+                if(_numeroPaginas == 0 && value > 0)
                 {
-                    numeroPaginas = value;
+                    _numeroPaginas = value;
                 }
             }
         }

@@ -11,15 +11,15 @@ namespace Aula_C__15._06._2026.Models
         private int _mes;
         private int _ano;
 
-        private int Dia
+        public int Dia
         {
             get { return _dia; }
             set
             {
-                if(_dia == 0 && (value > 0 || value < 32)) _dia = value;
+                if(_dia == 0 && value > 0 && value < 32) _dia = value;
             }
         }
-        private int Mes
+        public int Mes
         {
             get { return _mes; }
             set
@@ -27,7 +27,7 @@ namespace Aula_C__15._06._2026.Models
                 if(_mes == 0 && (value > 0 || value < 13)) _mes = value;
             }
         }
-        private int Ano
+        public int Ano
         {
             get { return _ano; }
             set

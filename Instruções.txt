@@ -1,26 +1,26 @@
 Nível Iniciante: Conceitos Básicos e Encapsulamento:
 
-Crie uma classe Aluno com os atributos privados nome, matricula e nota. Adicione os métodos get e set para cada um.
-Na classe Aluno, altere o setNota para que ele não permita notas menores que 0 ou maiores que 10.
-Crie uma classe Produto com os atributos privados nome, preco e quantidade. Crie os métodos acessores e modificadores.
-No método setPreco da classe Produto, adicione uma verificação para não aceitar preços negativos.
-Crie uma classe Livro com titulo, autor e numeroPaginas. Use os métodos get e set.
-Crie uma classe ContaBancaria com numeroConta e saldo. Faça com que o saldo só possa ser alterado através de métodos como depositar e sacar.
-Crie uma classe Carro com marca, modelo e ano. Valide o setAno para não aceitar carros fabricados antes do ano 1886.
-Crie uma classe Pessoa com idade. No setIdade, verifique se a pessoa é maior de idade (retorne um booleano ou exiba uma mensagem).
-Crie uma classe Retangulo com base e altura. Adicione os métodos get e set e um método calcularArea.
-Crie uma classe Funcionario com nome e salario. Use o setSalario para garantir que o salário não seja reajustado para um valor menor. [1, 2]
+Crie uma classe Aluno com os atributos privados nome, matricula e nota. Adicione os métodos get e set para cada um.   - Feito
+Na classe Aluno, altere o setNota para que ele não permita notas menores que 0 ou maiores que 10.   - Feito
+Crie uma classe Produto com os atributos privados nome, preco e quantidade. Crie os métodos acessores e modificadores.   - Feito
+No método setPreco da classe Produto, adicione uma verificação para não aceitar preços negativos.   - Feito
+Crie uma classe Livro com titulo, autor e numeroPaginas. Use os métodos get e set.   - Feito
+Crie uma classe ContaBancaria com numeroConta e saldo. Faça com que o saldo só possa ser alterado através de métodos como depositar e sacar.   - Feito
+Crie uma classe Carro com marca, modelo e ano. Valide o setAno para não aceitar carros fabricados antes do ano 1886.   - Feito
+Crie uma classe Pessoa com idade. No setIdade, verifique se a pessoa é maior de idade (retorne um booleano ou exiba uma mensagem).   - Feito
+Crie uma classe Retangulo com base e altura. Adicione os métodos get e set e um método calcularArea.   - Feito
+Crie uma classe Funcionario com nome e salario. Use o setSalario para garantir que o salário não seja reajustado para um valor menor. [1, 2]   - Feito
 
 
 Nível Intermediário:
 
-Crie uma classe Circulo com o atributo raio. O get do diâmetro deve retornar 2 * raio e o get da área deve retornar π × raio².
-Crie uma classe Data com dia, mes e ano. Use o setDia para validar se o valor está entre 1 e 31.
-Melhore o exercício anterior (12): adicione regras de validação para os meses de 30 dias e anos bissextos no setAno.
-Crie uma classe Temperatura com valorEmCelsius. Crie métodos get e set para Celsius, mas adicione um método que retorne o valor em Fahrenheit.
-Crie uma classe Voo com numeroVoo, origem e destino. Use o setOrigem para verificar se o destino e a origem não são a mesma cidade.
-Crie uma classe Paciente com nome e peso. Valide o setPeso para não aceitar valores menores ou iguais a zero.
+Crie uma classe Circulo com o atributo raio. O get do diâmetro deve retornar 2 * raio e o get da área deve retornar π × raio².   - Feito
+Crie uma classe Data com dia, mes e ano. Use o setDia para validar se o valor está entre 1 e 31.   - Feito
+Melhore o exercício anterior (12): adicione regras de validação para os meses de 30 dias e anos bissextos no setAno.   - Feito
+Crie uma classe Temperatura com valorEmCelsius. Crie métodos get e set para Celsius, mas adicione um método que retorne o valor em Fahrenheit.   - Feito
+Crie uma classe Voo com numeroVoo, origem e destino. Use o setOrigem para verificar se o destino e a origem não são a mesma cidade.   - Feito
+Crie uma classe Paciente com nome e peso. Valide o setPeso para não aceitar valores menores ou iguais a zero.   - Feito
 Crie uma classe Triangulo com ladoA, ladoB e ladoC. Valide no set se os lados formam um triângulo válido antes de atribuí-los.
-Crie uma classe Imovel com endereco e valor. Crie métodos get e set e um método extra chamado aplicarDesconto(porcentagem).
+Crie uma classe Imovel com endereco e valor. Crie métodos get e set e um método extra chamado aplicarDesconto(porcentagem).   - Feito
 Crie uma classe Agenda com um atributo do tipo Contato (crie a classe Contato com nome e telefone). Use get e set para acessar a classe interna.
 Crie uma classe Empresa com nome e uma lista de Funcionario (do exercício 10). Crie métodos para adicionar funcionários e um get que retorne a folha de pagamento total. [1, 2]
