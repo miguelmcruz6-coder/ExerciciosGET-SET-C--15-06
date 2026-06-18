@@ -15,7 +15,7 @@ namespace Aula_C__15._06._2026.Models
             get {return _altura;}
             set
             {
-                if(value > 0)
+                if(value > 0 && value != _base)
                 {
                     _altura = value;
                 }
@@ -26,23 +26,29 @@ namespace Aula_C__15._06._2026.Models
             get {return _base;}
             set
             {
-                if(value > 0)
+                if(value > 0 && value != _altura)
                 {
                     _base = value;
                 }
             }
         }
 
-        public void calcularArea()
+        public void CalcularArea()
         {
+            Console.Write("Área: ");
             if(_altura > 0 && _base > 0)
             {
-                Console.WriteLine($"Área: {_base * _altura}");
+                Console.WriteLine((Base * Altura));
             }
             else
             {
                 Console.WriteLine("Dados Insuficientes");
             }
+        }
+        public void Apresentar()
+        {
+            Console.WriteLine($"Altura: {Altura}\nBase: {Base}");
+            CalcularArea();
         }
     }
 }

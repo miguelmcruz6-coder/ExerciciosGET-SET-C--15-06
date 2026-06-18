@@ -24,5 +24,10 @@ namespace Aula_C__15._06._2026.Models
         {
             get { return ((_valorEmCelsius * 9 / 5) + 32); }
         }
+
+        public void MostrarTemperaturas()
+        {
+            Console.WriteLine($"Celsius: °{Celsius}\nFahrenheit: °{Fahrenheit}");
+        }
     }
 }

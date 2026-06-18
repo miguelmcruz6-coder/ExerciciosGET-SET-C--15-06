@@ -10,7 +10,7 @@ namespace Aula_C__15._06._2026.Models
     public class Funcionario
     {
         private string _nome = string.Empty;
-        private decimal _salario;
+        private double _salario;
 
         public string Nome
         {
@@ -23,7 +23,7 @@ namespace Aula_C__15._06._2026.Models
                 }
             }
         }
-        public decimal Salario
+        public double Salario
         {
             get { return _salario; }
             set
@@ -33,6 +33,11 @@ namespace Aula_C__15._06._2026.Models
                     _salario = value;
                 }
             }
+        }
+        
+        public void Apresentar()
+        {
+            Console.WriteLine($"Nome: {Nome}\nSalario: {Salario}");
         }
     }
 }

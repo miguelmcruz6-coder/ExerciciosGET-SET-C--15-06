@@ -40,5 +40,9 @@ namespace Aula_C__15._06._2026.Models
             }
             Console.WriteLine($"Saldo: {_saldo}");
         }
+        public void MostrarSaldo()
+        {
+            Console.WriteLine($"Saldo: {_saldo}");
+        }
     }
 }

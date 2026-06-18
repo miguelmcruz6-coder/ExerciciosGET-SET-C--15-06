@@ -32,8 +32,13 @@ namespace Aula_C__15._06._2026.Models
             get { return _ano; }
             set
             {
-                if(_ano == 0 && (value > 1950 || value < 2027)) _ano = value;
+                if(_ano == 0 && (value > 0 || value < 2027)) _ano = value;
             }
+        }
+
+        public void MostrarData()
+        {
+            Console.WriteLine($"{Dia}/{Mes}/{Ano}");
         }
     }
 }

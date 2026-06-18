@@ -44,5 +44,10 @@ namespace Aula_C__15._06._2026.Models
                 }
             }
         }
+
+        public void Apresentar()
+        {
+            Console.WriteLine($"Marca: {Marca}\nModelo: {Modelo}\nAno: {Ano}");
+        }
     }
 }

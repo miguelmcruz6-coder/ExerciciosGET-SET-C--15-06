@@ -12,7 +12,7 @@ namespace Aula_C__15._06._2026.Models
             get { return LadoA; }
             set
             {
-                if (ValidarLado(value))
+                if (value > 0)
                 {
                     LadoA = value;
                 }
@@ -23,7 +23,7 @@ namespace Aula_C__15._06._2026.Models
             get { return LadoB; }
             set
             {
-                if (ValidarLado(value))
+                if (value > 0)
                 {
                     LadoB = value;
                 }
@@ -34,19 +34,20 @@ namespace Aula_C__15._06._2026.Models
             get { return LadoC; }
             set
             {
-                if (ValidarLado(value))
+                if (value > 0)
                 {
                     LadoC = value;
                 }
             }
         }
-        public bool ValidarLado(double lado)
+        public double Perimetro 
+        { 
+            get{return (LadoA + LadoB + LadoC);}
+        }
+
+        public void Apresentar()
         {
-            if (lado > 0)
-            {
-                return true;
-            }
-            return false;
+            Console.WriteLine($"Lado A: {LadoA}\nLado B: {LadoB}\nLado : {LadoC}\nPerimetro: {Perimetro}");
         }
     }
 }

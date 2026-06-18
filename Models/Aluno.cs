@@ -44,5 +44,16 @@ namespace Aula_C__15._06._2026.Models
                 }
             }
         }
+
+        public void AdicionarNota()
+        {
+            Console.WriteLine("Digite a nota");
+            Nota = double.Parse(Console.ReadLine()!);
+        }
+
+        public void Apresentar()
+        {
+            Console.WriteLine($"Nome: {Nome}\nNota: {Nota}\nMatricula: {Matricula}");
+        }
     }
 }

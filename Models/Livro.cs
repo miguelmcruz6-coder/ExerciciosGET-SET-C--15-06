@@ -44,5 +44,10 @@ namespace Aula_C__15._06._2026.Models
                 }
             }
         }
+
+        public void Apresentar()
+        {
+            Console.WriteLine($"Título: {Titulo}\nNumero de Paginas: {NumeroPaginas}\nAutor: {Autor}");
+        }
     }
 }

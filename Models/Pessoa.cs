@@ -34,5 +34,18 @@ namespace Aula_C__15._06._2026.Models
                 }
             }
         }
+
+        public void Apresentar()
+        {
+            Console.Write($"Idade: {Idade}\nMaior de idade: ");
+            if (MaiorIdade)
+            {
+                Console.WriteLine("Sim");
+            }
+            else
+            {
+                Console.WriteLine("Não");
+            }
+        }
     }
 }

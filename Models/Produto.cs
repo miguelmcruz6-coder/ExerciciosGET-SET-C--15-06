@@ -38,11 +38,16 @@ namespace Aula_C__15._06._2026.Models
             get { return _quantidade; }
             set
             {
-                if(value >= 0)
+                if(value > 0)
                 {
                     _quantidade = value;
                 }
             }
+        }
+
+        public void Apresentar()
+        {
+            Console.WriteLine($"Nome: {Nome}\nPreço: R${Preco}\nQuantidade: {Quantidade}");
         }
     }
 }
