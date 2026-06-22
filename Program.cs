@@ -7,7 +7,7 @@ using Aula_C__15._06._2026.Models;
 
 bool continuar = true;
 
-void EscreverLista(string linha1, string linha2, string linha3, string linha4, string linha5, string linha6, string linha7, string linha8, string linha9, string linha10)
+void EscreverLista(string linha1, string linha2, string linha3, string linha4, string linha5)
 {
     Console.WriteLine("Digite o número ao lado da opção desejada");
     Console.WriteLine($"0 - Sair");
@@ -16,11 +16,6 @@ void EscreverLista(string linha1, string linha2, string linha3, string linha4, s
     if(linha3 is not null)  Console.WriteLine($"3 - {linha3}");
     if(linha4 is not null)  Console.WriteLine($"4 - {linha4}");
     if(linha5 is not null)  Console.WriteLine($"5 - {linha5}");
-    if(linha6 is not null)  Console.WriteLine($"6 - {linha6}");
-    if(linha7 is not null)  Console.WriteLine($"7 - {linha7}");
-    if(linha8 is not null)  Console.WriteLine($"8 - {linha8}");
-    if(linha9 is not null)  Console.WriteLine($"9 - {linha9}");
-    if(linha10 is not null)  Console.WriteLine($"10 - {linha10}");
 }
 
 ///////////////////////////////////////////////////
@@ -39,7 +34,7 @@ aluno.Matricula = 100000000;
 
 while (continuar)
 {
-    EscreverLista("Adicionar Nota", "Apresentar Aluno", "", "", "", "", "", "", "", "");
+    EscreverLista("Adicionar Nota", "Apresentar Aluno", "", "", "");
     switch (Console.ReadLine())
     {
         case "1":
@@ -98,7 +93,7 @@ decimal valor;
 
 while (continuar)
 {
-    EscreverLista("Depositar", "Sacar", "Mostrar Saldo", "", "", "", "", "", "", "");
+    EscreverLista("Depositar", "Sacar", "Mostrar Saldo", "", "");
     switch (int.Parse(Console.ReadLine()!))
     {
         case 1:
@@ -158,7 +153,7 @@ pessoa.Apresentar();
 Retangulo retangulo = new();
 while (continuar)
 {
-    EscreverLista("Adicionar Altura", "Adicionar Base", "Calcular Área", "Apresentar", "", "", "", "", "", "");
+    EscreverLista("Adicionar Altura", "Adicionar Base", "Calcular Área", "Apresentar", "");
     switch (Console.ReadLine())
     {
         case "1":
@@ -200,7 +195,7 @@ funcionario.Nome = Console.ReadLine()!;
 
 while (continuar)
 {
-    EscreverLista("Mudar Salário", "Apresentar", "", "", "", "", "", "", "", "");
+    EscreverLista("Mudar Salário", "Apresentar", "", "", "");
     switch (Console.ReadLine())
     {
         case "1":
@@ -335,7 +330,7 @@ Agenda agenda = new();
 
 while (continuar)
 {
-    EscreverLista("Adicionar Contato", "ListarContatos", "", "", "", "", "", "", "", "");
+    EscreverLista("Adicionar Contato", "ListarContatos", "", "", "");
     switch (Console.ReadLine())
     {
         case "1":
@@ -364,7 +359,7 @@ Empresa empresa = new();
 
 while (continuar)
 {
-    EscreverLista("Adicionar Funcionário", "Alterar Salário", "Mostrar Folha de Pagamento", "", "", "", "", "", "", "");
+    EscreverLista("Adicionar Funcionário", "Alterar Salário", "Mostrar Folha de Pagamento", "", "");
     switch (Console.ReadLine())
     {
         case "1":
